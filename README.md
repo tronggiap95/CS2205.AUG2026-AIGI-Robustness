@@ -6,10 +6,11 @@
 Giảng viên: PGS.TS. Lê Đình Duy.
 
 - Học viên: Nguyễn Trọng Giáp – 26848056
-- Video trình bày (≤ 5 phút): https://youtu.be/BmlqtIuHMlA
+- Video trình bày (≤ 5 phút): https://youtu.be/cg2p2yyeaFY
 
 | Tập tin | Nội dung |
 |---|---|
 | [DeCuong.pdf](DeCuong.pdf) | Đề cương nghiên cứu (Google Docs, ≤ 5 trang) |
-| [Slide.pdf](Slide.pdf) | Slide trình bày (9 slide) |
+| [Slide.pdf](Slide.pdf) | Slide trình bày (10 slide) |
+| [Slide.pptx](Slide.pptx) | Bản PowerPoint của slide |
 | [Poster.pdf](Poster.pdf) | Poster |
